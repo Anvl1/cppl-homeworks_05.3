@@ -61,8 +61,7 @@ int main()
     // Создаем экземпляр функтора
     DivisibleByThreeCounter counter;
 
-    // Используем std::for_each для обработки вектора
-    std::for_each(numbers.begin(), numbers.end(), counter);
+    counter = std::for_each(numbers.begin(), numbers.end(), counter);
 
     // Выводим результаты
     std::cout << "[OUT]: get_sum() = " << counter.get_sum() << std::endl;
